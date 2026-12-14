@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="78" viewBox="0 0 370 78" role="img" aria-label="游戏大厅">
+<rect x="1" y="1" width="368" height="76" rx="12" fill="#151f49" stroke="#384779" stroke-width="2"/>
+<g transform="translate(20 20)" fill="#6febdb" shape-rendering="crispEdges"><path d="M4 8h4V4h10v4h8V4h10v4h4v8h4v16h-4v4h-8v-4h-4v-4H16v4h-4v4H4v-4H0V16h4z"/><path fill="#172345" d="M10 12h4v4h4v4h-4v4h-4v-4H6v-4h4z"/><path fill="#ee684d" d="M32 12h5v5h-5z"/><path fill="#172345" d="M26 18h5v5h-5z"/></g>
+<text x="80" y="48" fill="#ffefd4" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700">游戏大厅</text>
+<text x="200" y="45" fill="#6febdb" font-family="ui-monospace, monospace" font-size="14" letter-spacing="1.6" font-weight="bold">ARCADE</text>
+<path d="M319 49l20-20m-17 0h17v17" fill="none" stroke="#6febdb" stroke-width="4"/>
+</svg>
